@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bar Fundo de Quintal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bar Fundo de Quintal</h1>
+    <h2>(Bar da Árvore)</h2>
+  </header>
+
+  <!-- Abas -->
+  <div class="tabs">
+    <div class="tab active" onclick="mostrarMesas()">Mesas</div>
+    <div class="tab" onclick="mostrarHistorico()">Histórico de Vendas</div>
+  </div>
+
+  <!-- Tabela de mesas -->
+  <table id="tabela-mesas">
+    <tbody>
+      <tr>
+        <td><button class="mesa livre" data-id="0">SeSaGi</button></td>
+        <td><button class="mesa livre" data-id="1">Pinheiro</button></td>
+        <td><button class="mesa livre" data-id="2">Moita</button></td>
+        <td><button class="mesa livre" data-id="3">GF0</button></td>
+        <td><button class="mesa livre" data-id="4">GF1</button></td>
+        <td><button class="mesa livre" data-id="5">GF2</button></td>
+        <td><button class="mesa livre" data-id="6">VD1</button></td>
+      </tr>
+      <tr>
+        <td><button class="mesa livre" data-id="7">VD2</button></td>
+        <td><button class="mesa livre" data-id="8">Pinguela</button></td>
+        <td><button class="mesa livre" data-id="9">Ponte</button></td>
+        <td><button class="mesa livre" data-id="10">GF3</button></td>
+        <td><button class="mesa livre" data-id="11">GF4</button></td>
+        <td><button class="mesa livre" data-id="12">Gf5</button></td>
+        <td><button class="mesa livre" data-id="13">GFT1</button></td>
+      </tr>
+      <tr>
+        <td><button class="mesa livre" data-id="14">GFT2</button></td>
+        <td><button class="mesa livre" data-id="15">PITANGA</button></td>
+        <td><button class="mesa livre" data-id="16">Rampa</button></td>
+        <td><button class="mesa livre" data-id="17">Meio</button></td>
+        <td><button class="mesa livre" data-id="18">Dez</button></td>
+        <td><button class="mesa livre" data-id="19">Estrela 1</button></td>
+        <td><button class="mesa livre" data-id="20">Estrela 2</button></td>
+      </tr>
+      <tr>
+        <td><button class="mesa livre" data-id="21">Big1</button></td>
+        <td><button class="mesa livre" data-id="22">Big2</button></td>
+        <td><button class="mesa livre" data-id="23">Big3</button></td>
+        <td><button class="mesa livre" data-id="24">Gabidu</button></td>
+        <td><button class="mesa livre" data-id="25">VD3</button></td>
+        <td><button class="mesa livre" data-id="26">VD4</button></td>
+        <td><button class="mesa livre" data-id="27">VD5</button></td>
+      </tr>
+      <tr>
+        <td><button class="mesa livre" data-id="28">Manga</button></td>
+        <td><button class="mesa livre" data-id="29">Tônia</button></td>
+        <td><button class="mesa livre" data-id="30">Nando</button></td>
+        <td></td><td></td><td></td><td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Modal (formulário da mesa) -->
+  <div id="overlay"></div>
+  <div id="form-produto">
+    <h2 id="titulo-mesa">Mesa</h2>
+
+    <label for="status">Status:</label>
+    <select id="status"></select>
+
+    <div style="position:relative; margin-top:10px;">
+      <input type="text" id="produto-input" placeholder="Digite o produto..." autocomplete="off">
+      <ul id="sugestoes"></ul>
+    </div>
+
+    <button id="adicionar-produto">Adicionar</button>
+
+    <ul id="historico-produtos"></ul>
+
+    <div id="totais">
+      <p>Total: R$ <span id="total">0.00</span></p>
+      <p>Taxa 10%: R$ <span id="taxa">0.00</span></p>
+      <p>Total c/ 10%: R$ <span id="total-com-taxa">0.00</span></p>
+      <label><input type="checkbox" id="incluir10"> Incluir 10%</label>
+    </div>
+
+    <button id="fechar-conta">Fechar Conta</button>
+    <button id="fechar-produto">Fechar</button>
+  </div>
+
+  <!-- Histórico -->
+  <div id="historico">
+    <h2>Histórico de Vendas</h2>
+    <ul id="lista-historico"></ul>
+    <p><strong>Total Faturado: R$ <span id="total-faturado">0.00</span></strong></p>
+    <button onclick="mostrarMesas()">⬅ Voltar para Mesas</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

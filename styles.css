@@ -1,0 +1,211 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+}
+
+/* Cabeçalho */
+header {
+  background: #333;
+  color: #fff;
+  padding: 15px;
+  text-align: center; /* centraliza tudo dentro */
+}
+header h1, header h2 {
+  margin: 5px 0;
+}
+
+/* Layout de abas */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.tab {
+  padding: 10px 20px;
+  margin: 0 5px;
+  background: #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #4CAF50;
+  color: white;
+}
+
+/* Tabela de mesas */
+#tabela-mesas {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+#tabela-mesas td {
+  padding: 10px;
+  text-align: center;
+}
+
+button.mesa {
+  width: 80px;
+  height: 80px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ✅ Cores de status */
+button.mesa.livre {
+  background: #4CAF50;   /* Verde */
+  color: white;
+}
+
+button.mesa.ocupada {
+  background: #D4A017;   /* Amarelo mostarda */
+  color: white;
+}
+
+button.mesa.reservada {
+  background: #1E90FF;   /* Azul */
+  color: white;
+}
+
+/* Modal - estilo clássico */
+#form-produto {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+  padding: 20px;
+  z-index: 1001;
+  text-align: center;
+}
+
+#overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+}
+
+#form-produto h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Lista de produtos adicionados */
+#historico-produtos {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+#historico-produtos li {
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Totais */
+#totais {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Botões dentro do modal */
+#form-produto button {
+  margin: 6px 3px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#form-produto button:hover {
+  opacity: 0.9;
+}
+
+#fechar-conta {
+  background: #f44336;
+  color: white;
+}
+
+#adicionar-produto {
+  background: #4CAF50;
+  color: white;
+}
+
+#fechar-produto {
+  background: #777;
+  color: white;
+}
+
+/* Histórico de vendas */
+#historico {
+  display: none;
+  padding: 20px;
+}
+
+#lista-historico {
+  list-style: none;
+  padding: 0;
+}
+
+#lista-historico li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #eee;
+  border-radius: 6px;
+}
+
+#total-faturado {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Sugestões de produtos */
+#sugestoes {
+  position: absolute;
+  background: white;
+  border: 1px solid #ccc;
+  width: 90%;
+  max-height: 150px;
+  overflow-y: auto;
+  margin-top: 2px;
+  list-style: none;
+  padding: 0;
+  z-index: 1002;
+}
+
+#sugestoes li {
+  padding: 8px;
+  cursor: pointer;
+}
+
+#sugestoes li:hover {
+  background: #eee;
+}
+
+/* Destaque quando navega com setas ↑ ↓ */
+#sugestoes li.highlight {
+  background-color: #4CAF50;
+  color: white;
+}
